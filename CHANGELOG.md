@@ -8,3 +8,10 @@
 
 ## 2026-11-20
 - contact.html: inquiry form field `heard` — label "How did you find me?" → "How did you hear about us?"; options "Google, Instagram or TikTok, The Knot or WeddingWire, Venue or vendor referral, Friend or family, Other" → "Google, Instagram, Facebook, The Knot, WeddingWire, A friend or couple, A vendor (photographer, venue, planner), Bridal show, Other"; now required, with an empty "Choose one" placeholder so visitors must pick. Why: requested by Kelvin.
+
+## 2026-12-02
+- weddings.html (wedding collections): removed the "2700K" label above Highlight and the "4000K" label above Cinematic; Feature label "3200K · MOST POPULAR" → "MOST POPULAR". Why: next to prices, couples could misread them as "$2.7K"; requested by Kelvin.
+- weddings.html: hero eyebrow "3200K · Wedding films" → "Wedding films". Why: Kelvin asked to remove all K values site-wide; they distract clients.
+- business.html: hero eyebrow "6500K · Business video" → "Business video". Why: same.
+- index.html: light-scale labels "2700K candlelight / 3200K golden hour / 4800K celebration / 5600K daylight / 6500K overcast" → "candlelight / golden hour / celebration / daylight / overcast"; service taglines "3200K · WEDDINGS / 4800K · EVENTS / 6500K · BUSINESS" → "WEDDINGS / EVENTS / BUSINESS". Why: same.
+- weddings.html: Feature card label `<span class="tagline k-warm">MOST POPULAR</span>` → `<span class="badge">Most popular</span>`. styles.css: added `.price-card{position:relative}` and a `.price-card .badge` style (amber pill centered on the card's top border). Why: all three package names and prices now line up; requested by Kelvin.
