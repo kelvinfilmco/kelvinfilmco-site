@@ -8,3 +8,6 @@
 
 ## 2026-11-20
 - contact.html: inquiry form field `heard` — label "How did you find me?" → "How did you hear about us?"; options "Google, Instagram or TikTok, The Knot or WeddingWire, Venue or vendor referral, Friend or family, Other" → "Google, Instagram, Facebook, The Knot, WeddingWire, A friend or couple, A vendor (photographer, venue, planner), Bridal show, Other"; now required, with an empty "Choose one" placeholder so visitors must pick. Why: requested by Kelvin.
+
+## 2026-12-02
+- weddings.html (wedding collections): removed the "2700K" label above Highlight and the "4000K" label above Cinematic; Feature label "3200K · MOST POPULAR" → "MOST POPULAR". Why: next to prices, couples could misread them as "$2.7K"; requested by Kelvin.
