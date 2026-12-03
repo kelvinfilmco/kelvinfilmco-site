@@ -129,6 +129,8 @@ a.card:hover{border-color:var(--line-strong);color:var(--text)}
 /* Pricing */
 .price-card{gap:20px;padding:36px 32px}
 .price-card.featured{border:2px solid var(--amber);background:#1D1A16}
+.price-card{position:relative}
+.price-card .badge{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);background:var(--amber);color:var(--ink);font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:999px;white-space:nowrap}
 .price-card.featured-blue{border:2px solid var(--blue)}
 .price-card h3{font-size:28px}
 .price-from{font-size:15px;color:var(--muted)}
