@@ -21,3 +21,4 @@
 - index.html, weddings.html, business.html, contact.html, thanks.html, 404.html: added The Knot square icon (75×75, same storefront link) in the footer, right after the @kelvinfilmco Instagram link. Why: requested by Kelvin.
 - styles.css: added .footer .knot-icon and .knot-badge styles (alignment and spacing only).
 - Both links use Kelvin's Knot snippet unchanged, plus rel="noopener" (standard safety for links that open a new tab).
+- All 6 pages (footer): The Knot icon `height="75" width="75"` → `height="24" width="24"`. Why: matches the footer text height; requested by Kelvin.
