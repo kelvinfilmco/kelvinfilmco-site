@@ -185,3 +185,9 @@ a.card:hover{border-color:var(--line-strong);color:var(--text)}
 .footer{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px;font-size:15px;color:var(--muted)}
 .footer .wordmark{color:var(--text)}
 .footer a{color:var(--muted)} .footer a:hover{color:var(--text)}
+.footer .knot-icon{display:inline-block;vertical-align:middle;margin-left:8px}
+.footer .social-icon{display:inline-block;vertical-align:middle;margin-left:8px;line-height:0}
+.footer .social-icon svg{display:block}
+.footer .knot-icon img{display:block}
+.knot-badge{margin:24px 0 0}
+.knot-badge img{display:block;height:auto}
