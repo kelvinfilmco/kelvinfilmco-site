@@ -23,3 +23,4 @@
 - Both links use Kelvin's Knot snippet unchanged, plus rel="noopener" (standard safety for links that open a new tab).
 - All 6 pages (footer): The Knot icon `height="75" width="75"` → `height="24" width="24"`. Why: matches the footer text height; requested by Kelvin.
 - All 6 pages (footer): added a 24px Instagram icon (inline SVG, footer text color) linking to https://instagram.com/kelvinfilmco, between @kelvinfilmco and The Knot icon. styles.css: .footer .social-icon alignment. Why: requested by Kelvin.
+- All 6 pages (footer): Instagram icon changed from a gray outline to Instagram's brand colors (gradient square with white camera glyph, inline SVG, still 24px). Why: match The Knot icon's brand-color style; requested by Kelvin.
