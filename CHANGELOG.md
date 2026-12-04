@@ -15,3 +15,9 @@
 - business.html: hero eyebrow "6500K · Business video" → "Business video". Why: same.
 - index.html: light-scale labels "2700K candlelight / 3200K golden hour / 4800K celebration / 5600K daylight / 6500K overcast" → "candlelight / golden hour / celebration / daylight / overcast"; service taglines "3200K · WEDDINGS / 4800K · EVENTS / 6500K · BUSINESS" → "WEDDINGS / EVENTS / BUSINESS". Why: same.
 - weddings.html: Feature card label `<span class="tagline k-warm">MOST POPULAR</span>` → `<span class="badge">Most popular</span>`. styles.css: added `.price-card{position:relative}` and a `.price-card .badge` style (amber pill centered on the card's top border). Why: all three package names and prices now line up; requested by Kelvin.
+
+## 2026-12-03
+- index.html: added The Knot "As Seen on The Knot" badge (190px, links to Kelvin's Knot storefront) below the Kind words box. Why: requested by Kelvin.
+- index.html, weddings.html, business.html, contact.html, thanks.html, 404.html: added The Knot square icon (75×75, same storefront link) in the footer, right after the @kelvinfilmco Instagram link. Why: requested by Kelvin.
+- styles.css: added .footer .knot-icon and .knot-badge styles (alignment and spacing only).
+- Both links use Kelvin's Knot snippet unchanged, plus rel="noopener" (standard safety for links that open a new tab).
