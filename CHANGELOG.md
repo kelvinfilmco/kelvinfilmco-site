@@ -24,3 +24,12 @@
 - All 6 pages (footer): The Knot icon `height="75" width="75"` → `height="24" width="24"`. Why: matches the footer text height; requested by Kelvin.
 - All 6 pages (footer): added a 24px Instagram icon (inline SVG, footer text color) linking to https://instagram.com/kelvinfilmco, between @kelvinfilmco and The Knot icon. styles.css: .footer .social-icon alignment. Why: requested by Kelvin.
 - All 6 pages (footer): Instagram icon changed from a gray outline to Instagram's brand colors (gradient square with white camera glyph, inline SVG, still 24px). Why: match The Knot icon's brand-color style; requested by Kelvin.
+
+## 2026-12-09 (requested by Kelvin)
+- business.html: Half-day "From $950", Full-day "From $1,900", Monthly "From $1,200/mo" → "Custom quote" (hours and deliverables unchanged). Intro "Custom quotes are available for larger productions." → "every quote is built around your project." Why: playbook has no business starting prices.
+- business.html: hero placeholder reel → Vimeo "3Bs Cafe Ad" (1253950302).
+- business.html: "I'm based in Grand Rapids" → "I'm based in Grandville, just outside Grand Rapids". Why: match About and outreach.
+- index.html: "Brand story / Coming soon" card → Vimeo "3Bs Cafe — Ad / Business film".
+- index.html: Kind words "Reviews … coming soon" → excerpt of Val's 5-star review (The Knot, 12/3/2026), first name only.
+- weddings.html: "Sneak peek within 7 days" moved from the Feature card into "Every collection includes …". Why: Kelvin confirmed all collections get it.
+- contact.html: "We hop on a quick call or meet for coffee." → "We set up a call by phone or Zoom, whichever you prefer."; "A signed contract and retainer" → "A signed contract and a 30% non-refundable retainer"; added og:title, og:description, og:url.
