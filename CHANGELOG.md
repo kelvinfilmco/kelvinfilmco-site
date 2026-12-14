@@ -33,3 +33,6 @@
 - index.html: Kind words "Reviews … coming soon" → excerpt of Val's 5-star review (The Knot, 12/3/2026), first name only.
 - weddings.html: "Sneak peek within 7 days" moved from the Feature card into "Every collection includes …". Why: Kelvin confirmed all collections get it.
 - contact.html: "We hop on a quick call or meet for coffee." → "We set up a call by phone or Zoom, whichever you prefer."; "A signed contract and retainer" → "A signed contract and a 30% non-refundable retainer"; added og:title, og:description, og:url.
+
+## 2026-12-14
+- _redirects (new): /film → https://vimeo.com/1244366195 (Val & Shaun Reveal), /call and /mv → https://calendar.app.google/e3T3dPVVXAW2qEud7 (booking page). All 302. Why: short links requested by Kelvin.
